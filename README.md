@@ -1,4 +1,3 @@
-````markdown
 *This activity has been created as part of the 42 curriculum by ssalimi.*
 
 # Get Next Line
@@ -252,4 +251,3 @@ free(line);
 ```
 
 Failing to free the returned pointer after each call may cause memory leaks.
-````
